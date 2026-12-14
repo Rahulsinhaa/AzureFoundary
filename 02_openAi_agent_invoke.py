@@ -21,7 +21,7 @@ openAiClient= client.get_openai_client(agent_name=AGENT_NAME)
 # responses.create() sends your question and waits for the agent's reply.
 # The agent uses the model and instructions saved when you created it.
 response = openAiClient.responses.create(
-    input="Hello, I need help with my computer. It won't start up properly. What should I do?",
+    input="score",
 )
 
 # response.output_text contains the text of the agent's reply.
